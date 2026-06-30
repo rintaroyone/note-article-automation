@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A worn notebook paper form — a school survey sheet — lying on the surface of a bicycle basket or across the knees of a middle school student, partially filled out, with one blank field still empty. A blue ballpoint pen rests beside it, cap loosened. The scene is set at a quiet street intersection in late May, early morning, around 7:50 AM. Soft golden-white morning light filters in from the left side, casting a gentle shadow of the bicycle onto pale asphalt. A red traffic signal light glows faintly out of focus in the upper background. The student's hands and the form are the focal point — no face visible. The color palette is muted: pale cream, dusty gray-blue, soft amber morning light, with low saturation and gentle contrast. The style sits between realism and quiet illustration — painterly but grounded, not stylized. Wide horizontal composition with soft negative space on the left for text overlay. The mood is calm, slightly hesitant, suspended — like a held breath before a decision.",
+  "style_notes_ja": "「書くべき言葉が決まらないまま信号に捕まっている朝」の静止感を、手元と調査票という小道具だけで表現する。顔を映さず、余白と朝の光で読者に想像の余地を残す。",
+  "motifs": [
+    "進路調査票",
+    "ボールペン",
+    "自転車のハンドルまたは膝",
+    "朝の信号（赤）",
+    "五月の朝の光"
+  ],
+  "palette": [
+    "pale cream",
+    "dusty gray-blue",
+    "soft amber",
+    "muted asphalt gray",
+    "faint red signal glow"
+  ],
+  "time_of_day": "early morning (around 7:50 AM)",
+  "composition": "wide horizontal with left negative space, close-up on hands and form in right-center",
+  "generated_at": "2026-05-26T22:23:53",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-18.md"
+}

@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A single onigiri in plain plastic wrap, partially unwrapped, resting on the edge of a plain office desk near a window. Soft, slightly cold March midday light falls across the desk. Outside the window, a low warehouse rooftop stretches into a quiet residential neighborhood under a pale overcast sky. A single pigeon stands motionless on the rooftop. The scene is calm, almost still. No human faces visible. Muted tones throughout — pale gray, faded white, dusty salmon pink from the onigiri wrapper. The composition is wide horizontal; the right side of the frame holds the window and rooftop view, while the left side is open with soft shadow on the desk surface, leaving generous negative space for text overlay. Painterly realism with a quiet, slightly desaturated palette. No dramatic lighting, no sharp contrast. The mood is gentle solitude — neither sad nor cheerful, just quietly present.",
+  "style_notes_ja": "異動初日の昼休み、窓の外の倉庫屋根と一個のおにぎりという小道具で、静かな「居場所のなさ」と「ささやかな落ち着き」の両方をにじませる。人物を排し、物と光だけで心理的な余白を表現する。",
+  "motifs": [
+    "コンビニのおにぎり（鮭）",
+    "オフィスの窓",
+    "倉庫の屋根",
+    "鳩",
+    "三月の冷たい日差し"
+  ],
+  "palette": [
+    "pale ash gray",
+    "dusty salmon pink",
+    "faded white",
+    "soft slate blue",
+    "warm beige"
+  ],
+  "time_of_day": "midday (early spring, cold light)",
+  "composition": "wide horizontal with generous left negative space",
+  "generated_at": "2026-04-16T00:19:59",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-04-16.md"
+}

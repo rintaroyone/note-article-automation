@@ -1,0 +1,21 @@
+{
+  "prompt_en": "A close-up of a small, neatly wrapped gift box resting on a lap or a dark bus seat, wrapped in pale sky-blue paper with carefully folded corners — one corner slightly crooked, gently pressed by a fingertip. A thin white ribbon lies loosely beside it, already untied. Soft, warm light from passing street lamps filters through a rain-specked bus window, casting faint moving shadows across the paper. The mood is quiet and introspective, early summer night. Shallow depth of field, soft focus on the imperfect fold. Color palette: muted pale blue, warm amber from streetlights, deep shadow gray. Painterly-photographic hybrid style, low saturation, gentle contrast. Wide horizontal composition with generous negative space on the left side for text placement. No faces, only hands and the wrapped gift visible. Subtle, still atmosphere — the kind of moment that feels important but looks ordinary.",
+  "style_notes_ja": "完璧に折られた包装紙のなかにある一か所だけ乱れた折り目を中心に据え、言葉にならない気持ちを物で語る。バスの夜の車窓光で、静かで少し胸が締まる空気感を出す。",
+  "motifs": [
+    "薄水色の包装紙",
+    "乱れた折り目",
+    "指先",
+    "バスの窓から差し込む街灯の光",
+    "外れたリボン"
+  ],
+  "palette": [
+    "pale sky blue",
+    "warm amber",
+    "deep shadow gray",
+    "soft ivory"
+  ],
+  "time_of_day": "early summer night",
+  "composition": "close-up horizontal with left negative space",
+  "generated_at": "2026-05-26T22:23:18",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-15.md"
+}

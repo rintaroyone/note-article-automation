@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A quiet nighttime kitchen interior, softly lit by a single overhead light casting a warm amber glow. On the counter, a dish rack with a few clean plates and cups, slightly damp, suggesting washing-up just finished. A glass of water sits alone on the countertop near the edge. The window above the sink reflects the dark night outside, with a faint blur of city lights or a dark sky. The atmosphere is still, domestic, and a little lonely. No people visible. Muted warm tones — cream walls, pale wood, soft gray shadows. Shallow depth of field, painterly texture between realism and illustration. Desaturated palette with gentle amber highlights. Wide horizontal composition with generous negative space on the left side for text placement. No dramatic lighting, no clutter. A sense of someone having just left the room, and a decision quietly waiting to be made.",
+  "style_notes_ja": "父娘の間にある「言葉にならない距離感」を、洗い物を終えたばかりの夜の台所という日常の場で静かに表現する。決定的な場面を描かず、誰かがいた気配と孤独感だけを残す。",
+  "motifs": [
+    "夜の台所",
+    "水切りかごの食器",
+    "コップの水",
+    "窓に映る暗い夜",
+    "消えかけた気配"
+  ],
+  "palette": [
+    "warm amber",
+    "muted cream",
+    "soft gray",
+    "pale wood beige",
+    "deep shadow navy"
+  ],
+  "time_of_day": "late night",
+  "composition": "wide horizontal with generous left negative space",
+  "generated_at": "2026-05-26T22:21:59",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-08.md"
+}

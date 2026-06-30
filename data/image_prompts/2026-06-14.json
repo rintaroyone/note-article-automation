@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A quiet residential street in Japan, late afternoon in May. A utility pole stands close to the frame edge, wrapped with several loops of faded yellow gaffer tape catching soft side light. The road forks gently to the right, disappearing between ordinary concrete block walls into a narrow lane that fades into soft bokeh. Asphalt is slightly damp and dark, reflecting pale sky. No people, no cats. Overgrown weeds push through a crack near the base of the pole. The scene is rendered in a style between photograph and watercolor painting — muted greens, dusty yellows, quiet grays. Contrast is gentle, saturation low. Natural afternoon light filters through young zelkova leaves, casting faint dappled shadows on the wall. Wide horizontal composition, large open sky in the upper right and empty road space on the left half to allow text placement. A sense of stillness and mild mystery, like a child pausing before an unfamiliar turn.",
+  "style_notes_ja": "物語の核心である「電柱の黄色いガムテープ」と「右に曲がる細い道」を静かに示し、不思議さと日常のはざまに漂う少女の足取りを暗示する。文字を置くための余白を左側に確保しながら、五月の光と静けさを優先した構図。",
+  "motifs": [
+    "黄色いガムテープの巻かれた電柱",
+    "細く曲がる知らない道",
+    "五月の午後の光",
+    "ブロック塀の続く路地",
+    "アスファルトのひび割れと雑草"
+  ],
+  "palette": [
+    "dusty yellow",
+    "muted gray-green",
+    "dark asphalt gray",
+    "pale sky blue",
+    "warm off-white"
+  ],
+  "time_of_day": "late afternoon",
+  "composition": "wide horizontal with left negative space and pole anchoring right edge",
+  "generated_at": "2026-05-26T22:23:08",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-14.md"
+}

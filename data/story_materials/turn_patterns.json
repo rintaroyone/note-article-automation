@@ -1,0 +1,22 @@
+{
+  "_description": "短編に入れる『転』のパターン集。事件性を上げず、日常の中での視点や事実の小さな反転を扱う。",
+  "_usage": "theme-pickerが各テーマ候補に転換のヒントを付けるときに参照。fiction-writerはここから『どこで景色が変わるか』を決める。",
+  "patterns": [
+    {"id": "small_misunderstanding_revealed", "label": "勘違いが判明する", "hint": "AだとずっとAだと思っていたものが、実はBだったとそっと知れる"},
+    {"id": "side_changes", "label": "立場の入れ替わり", "hint": "教える側だった人が今日は教わる側に立つ、など"},
+    {"id": "found_someone_else_remembered", "label": "覚えていてくれた人の発見", "hint": "自分がもう忘れていたことを、誰かが大事に覚えていた"},
+    {"id": "absent_person_speaks", "label": "そこにいない人の存在感", "hint": "残された物・声・席で、いない誰かが浮かび上がる"},
+    {"id": "decided_not_to_say", "label": "言わないと決める", "hint": "言いそうになって、言わない選択をすることで気持ちが整う"},
+    {"id": "saw_oneself_in_other", "label": "他人に自分を見る", "hint": "見知らぬ誰かの仕草に、過去の自分を重ねる"},
+    {"id": "old_thing_new_meaning", "label": "見慣れたものが別の意味を持つ", "hint": "毎日通る道や物が、今日だけ違って見える"},
+    {"id": "pretended_not_to_notice", "label": "気づいていないふりをする", "hint": "気づきを共有しないことが、相手への思いやりになる"},
+    {"id": "missed_the_chance", "label": "タイミングを逃す", "hint": "声をかけようとしたら相手が先に動いた／いなくなった"},
+    {"id": "kindness_from_stranger", "label": "知らない人のささやかな親切", "hint": "見知らぬ人の言葉や行動が、その日を少しだけ動かす"},
+    {"id": "habit_breaks", "label": "いつもの癖がほどける", "hint": "ずっとやってきた習慣を今日だけ崩してみる、または崩される"},
+    {"id": "two_versions_of_same_place", "label": "同じ場所の二つの顔", "hint": "昔と今、季節と季節、二つの記憶が同じ場所で重なる"},
+    {"id": "small_disagreement_softens", "label": "小さな対立がほどける", "hint": "好みの違いがあっても、その場は言わずに済ませる"},
+    {"id": "wrong_assumption_about_oneself", "label": "自分への思い込みが揺らぐ", "hint": "『自分はこういう人間だ』と思っていた像が少しずれる"},
+    {"id": "object_returns", "label": "物が戻ってくる", "hint": "なくしたもの／忘れていたものが思いがけず戻る"},
+    {"id": "reluctant_acceptance", "label": "しぶしぶの受け入れ", "hint": "認めたくなかった事実を、半ば認める方向に踏み出す"}
+  ]
+}

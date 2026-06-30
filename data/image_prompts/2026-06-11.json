@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A single mochi rice cake with smooth bean paste filling, resting on a small white ceramic plate, placed on a worn wooden counter near a shop window. A half-price sticker in soft orange is visible on the edge of the plate. Late afternoon sunlight slants in from the right side, casting a long gentle shadow. In the background, slightly out of focus, a glass display case reflects warm light, hinting at a traditional Japanese sweets shop. The mood is quiet and a little tender. No faces or figures visible. Muted warm tones — pale ivory, soft amber, faded gray. Photorealistic painting style, restrained saturation, soft contrast. Generous negative space on the left side, suitable for overlaying Japanese title text. Still, unhurried atmosphere. 3:2 horizontal aspect ratio.",
+  "style_notes_ja": "「半額のこしあん大福一個」という小さな選択に宿る、母への気持ちの温かさをそっと暗示する構図。説明しすぎず、光と影と静けさで感情を余白に滲ませる。",
+  "motifs": [
+    "こしあんの大福",
+    "半額シール",
+    "斜めの午後の光",
+    "木のカウンター",
+    "ガラスケースの反射"
+  ],
+  "palette": [
+    "pale ivory",
+    "soft amber",
+    "muted warm gray",
+    "faded orange",
+    "dusty white"
+  ],
+  "time_of_day": "late afternoon",
+  "composition": "wide horizontal with generous left negative space, subject positioned right-center",
+  "generated_at": "2026-05-26T22:22:33",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-11.md"
+}

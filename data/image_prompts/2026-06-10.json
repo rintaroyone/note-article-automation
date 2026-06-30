@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A quiet interior scene inside a small Japanese post office on an early summer afternoon. Soft diagonal sunlight streams through a large window, casting a long rectangular patch of warm light on the worn linoleum floor. In the foreground, slightly left of center, a pale numbered ticket slip — labeled '44' — rests on a plain surface, slightly out of focus. The right portion of the frame holds generous negative space: blurred rows of waiting chairs bathed in hazy light. In the far background, the indistinct silhouette of an elderly man seen from behind, seated upright, a small bag resting on his lap, gazing toward the window and the faint suggestion of a street outside. No faces visible. The atmosphere is still, unhurried, faintly melancholic. Muted warm tones — pale cream, soft amber, dusty grey — with gentle diffused light and low contrast. Style: painterly realism, quiet and understated, resembling a faded watercolor photograph. Wide horizontal composition with open negative space on the left for text placement.",
+  "style_notes_ja": "郵便局の待合という日常的な空間に差し込む初夏の光と、静かに座る老人の後ろ姿で、小説の「気まずさ」と「静けさ」の両方を表現する。番号札という小道具を前景に置くことで、物語の核心をさりげなく示す。",
+  "motifs": [
+    "番号札（44）",
+    "窓から差し込む光",
+    "老人の後ろ姿",
+    "待合の椅子",
+    "床に落ちる光の四角形"
+  ],
+  "palette": [
+    "pale cream",
+    "soft amber",
+    "dusty grey",
+    "muted warm white",
+    "faded sage"
+  ],
+  "time_of_day": "early afternoon",
+  "composition": "wide horizontal with left negative space and soft-focus background silhouette",
+  "generated_at": "2026-05-26T22:22:23",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-10.md"
+}

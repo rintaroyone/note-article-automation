@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A school uniform jacket sleeve resting on a wooden sewing desk, shot from slightly above at a quiet angle. The sleeve cuff lies flat, showing slightly uneven hand-stitched seam along the edge — imperfect but honest. A spool of thread and a pair of small scissors sit nearby, softly out of focus. Late afternoon light filters through a large classroom window, casting gentle diagonal shadows across the desk surface. The window reflects a pale blue sky and faint traces of an outdoor field. The atmosphere is still and unhurried, late May. Color palette is muted: washed navy of the fabric, warm ivory of the desk wood, soft ambient light. No human figures. Composition centers the sleeve slightly to the right, leaving generous empty space on the left for text overlay. The mood is quiet and a little tender — the feeling of something small being fixed by hand, alone, in an empty room.",
+  "style_notes_ja": "「自分でこっそり直した袖口」という小さな行為を中心に、誰かと共有した静かな放課後の気配を余白で表現する。人物は登場させず、制服の袖と縫い目という物だけで孤独でもなく賑やかでもない微妙な温かさを出す。",
+  "motifs": [
+    "制服の袖口",
+    "不揃いな縫い目",
+    "糸巻き",
+    "家庭科室の木の机",
+    "窓から差す午後の光"
+  ],
+  "palette": [
+    "muted navy",
+    "warm ivory",
+    "pale sky blue",
+    "soft amber",
+    "dusty white"
+  ],
+  "time_of_day": "late afternoon",
+  "composition": "right-centered subject with generous left negative space",
+  "generated_at": "2026-05-26T22:22:11",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-09.md"
+}

@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A quiet barbershop waiting area seen from outside through a glass window at night, soft warm interior light glowing against the cool dark blue of a May evening. Three simple wooden stools lined up along the wall, one slightly displaced. A worn magazine rack, empty. Reflections of street lights shimmer faintly on the window glass. The viewpoint is from outside, slightly angled, as if a passerby glanced in. No faces visible. The mood is still and a little lonely, yet carries a faint warmth. In the lower right corner, a blurred reflection of bare pavement hints at the walk home. Muted tones — dusty beige interior, soft amber light, cool slate blue exterior. Painterly realism with gentle grain, low contrast, low saturation. Wide horizontal composition with generous negative space on the left side for text placement.",
+  "style_notes_ja": "床屋の待合という小さな空間を夜の窓越しに切り取り、淡い内側の光と五月の夜気の温度差で、小説の静かな余韻と「少しだけ刺さった」感覚を表現する。",
+  "motifs": [
+    "床屋の待合スツール",
+    "空の雑誌棚",
+    "夜の窓ガラスの反射",
+    "五月の夜風",
+    "帰り道の舗道"
+  ],
+  "palette": [
+    "dusty beige",
+    "soft amber",
+    "cool slate blue",
+    "pale ash gray",
+    "muted ivory"
+  ],
+  "time_of_day": "night (around 8pm, early summer)",
+  "composition": "wide horizontal with generous left negative space, interior viewed through window",
+  "generated_at": "2026-05-26T22:22:57",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-13.md"
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "date": "2026-04-15",
+    "theme": "単身赴任の父が残していった折り畳み傘が玄関に立てかけられたまま、今年の春雨も誰にも使われずに終わろうとしている",
+    "title": "紺の骨",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-15.md",
+    "char_count": 1142,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "紺の骨",
+      "傘立てのなか",
+      "置いといて"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-16",
+    "theme": "異動初日の昼休み、前の職場の近くのコンビニでつい買っていたいつものおにぎりを、新しい窓の外を見ながら一人で食べた",
+    "title": "鮭、百四十円",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-16.md",
+    "char_count": 1198,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "鮭、百四十円",
+      "窓のある席",
+      "同じ鳩かどうか"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-17",
+    "theme": "幼い息子が「このみち、もうとおらないの？」と聞いた——引っ越し前日の朝、最後の登園路に差した春の光が、やけに長く伸びていた",
+    "title": "角を曲がるまで",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-17.md",
+    "char_count": 1058,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "角を曲がるまで",
+      "埋めた跡",
+      "また来てもいい"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-18",
+    "theme": "三年間同じ席で向かい合って働いていた同僚の机が、今朝から空になった——正午の光が、何も置かれた跡のない天板を静かに照らしていた",
+    "title": "根の深さ",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-18.md",
+    "char_count": 1064,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "根の深さ",
+      "空いた机の広さ",
+      "いつでもそこにいたから"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-19",
+    "theme": "入学式帰りの母娘がホームで電車を待っていた——隣に立っていた私は、その揃いの背丈にかつての自分と母を重ねて、何となく一本遅らせた",
+    "title": "肩の高さ",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-19.md",
+    "char_count": 938,
+    "warnings": [
+      "文字数不足: 938字（最低1000字）"
+    ],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "肩の高さ",
+      "六分後の電車",
+      "別に、と娘は言った"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-20",
+    "theme": "毎朝必ず挨拶を交わしていた踏切の警備員の姿が今日はなく、遮断機だけがいつも通りに降りた",
+    "title": "空の椅子",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-20.md",
+    "char_count": 1019,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "空の椅子",
+      "七時二十分の旗",
+      "ちゃんと見ててくれる人"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-21",
+    "theme": "実家の押し入れから、まだ宛先を書いていない絵葉書が出てきた——桜の柄で、消印のない春が、誰にも届かないまま十年以上そこにあった",
+    "title": "宛名のない春",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-21.md",
+    "char_count": 1021,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "宛名のない春",
+      "十三枚の桜",
+      "消印なし"
+    ],
+    "note_status": "saved"
+  }
+]

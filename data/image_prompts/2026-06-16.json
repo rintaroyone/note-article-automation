@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A worn and gently aged medication record booklet resting on a lap, its cover decorated with a small faded cat sticker, corners softly rounded from years of handling. The booklet is slightly open, revealing columns of neatly printed dates and medication names. Beside it, a numbered paper ticket lies on a pale surface. Soft, diffused afternoon light filters through a frosted pharmacy window, casting quiet shadows. The mood is still and hushed, tinged with quiet solitude. Muted tones of warm beige, dusty ivory, and soft gray. No faces visible — only hands resting gently on the open booklet, and a blurred glimpse of an empty waiting room chair in the background. The composition is wide and horizontal with generous negative space on the left side, leaving room for text. Painterly realism with restrained saturation, gentle contrast, and a sense of calm melancholy. No dramatic lighting. Silence and stillness are the subjects.",
+  "style_notes_ja": "猫のシールが貼られた古びたお薬手帳と番号札という小道具を中心に、静かな待合室の空気と孤独な日常を、顔を見せずそっと切り取った構図。結末や人物像を語らず、「繰り返される日々のお守り」のような手帳の質感で余韻を残す。",
+  "motifs": [
+    "お薬手帳",
+    "猫のシール",
+    "番号札",
+    "午後の窓光",
+    "空の待合椅子"
+  ],
+  "palette": [
+    "warm beige",
+    "dusty ivory",
+    "soft gray",
+    "pale amber",
+    "muted sage"
+  ],
+  "time_of_day": "late afternoon",
+  "composition": "wide horizontal with generous left negative space",
+  "generated_at": "2026-05-26T22:23:30",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-16.md"
+}

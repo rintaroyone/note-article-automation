@@ -1,0 +1,332 @@
+[
+  {
+    "date": "2026-06-19",
+    "theme": "期末テスト初日の朝、答案用紙を机に置いた瞬間、自分の消しゴムだけないことに気づいた中3の男子——梅雨の蒸し暑い教室で、隣に借りるかどうかを三分間考え続ける",
+    "theme_meta": {
+      "theme": "期末テスト初日の朝、答案用紙を机に置いた瞬間、自分の消しゴムだけないことに気づいた中3の男子——梅雨の蒸し暑い教室で、隣に借りるかどうかを三分間考え続ける",
+      "theme_type": "transition_moment",
+      "tone": "suspenseful",
+      "character": "junior_high_student",
+      "setting": "classroom",
+      "season_motif": "rainy_season"
+    },
+    "title": "【短編小説】黄色い消しゴム",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-19.md",
+    "char_count": 1119,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】黄色い消しゴム",
+      "【短編小説】渡辺の筆箱",
+      "【短編小説】「律令」の「律」"
+    ]
+  },
+  {
+    "date": "2026-06-20",
+    "theme": "梅雨入り直前の放課後、返すタイミングを逃し続けていた傘を今日こそ渡そうとした高校生の女子が、相手がすでに新しい傘を持っているのを昇降口で見てしまう——必要とされなくなったものを、それでも差し出すかどうか、雨の匂いの中で三秒迷う。",
+    "theme_meta": {
+      "theme": "梅雨入り直前の放課後、返すタイミングを逃し続けていた傘を今日こそ渡そうとした高校生の女子が、相手がすでに新しい傘を持っているのを昇降口で見てしまう——必要とされなくなったものを、それでも差し出すかどうか、雨の匂いの中で三秒迷う。",
+      "theme_type": "object_centered",
+      "tone": "romance",
+      "character": "high_school_student",
+      "setting": "school_entrance",
+      "season_motif": "rainy_season"
+    },
+    "title": "【短編小説】青いストライプの傘",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-20.md",
+    "char_count": 1012,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】青いストライプの傘",
+      "【短編小説】濃い青の傘を持って",
+      "【短編小説】傘が、ただの傘になった日"
+    ]
+  },
+  {
+    "date": "2026-06-21",
+    "theme": "バス停の屋根の下、雨宿りしていたひとり暮らしの老女が「この傘立て、昔から三本目だけ少し斜め」と言う——帰りに確かめようとした接客業の若者は、そのバス停に傘立てなど最初からなかったことを思い出す。",
+    "theme_meta": {
+      "theme": "バス停の屋根の下、雨宿りしていたひとり暮らしの老女が「この傘立て、昔から三本目だけ少し斜め」と言う——帰りに確かめようとした接客業の若者は、そのバス停に傘立てなど最初からなかったことを思い出す。",
+      "theme_type": "small_observation",
+      "tone": "slightly_strange",
+      "character": "elderly_solo",
+      "setting": "bus_stop",
+      "season_motif": "rainy_season"
+    },
+    "title": "【短編小説】三本目だけ斜め",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-21.md",
+    "char_count": 1190,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】三本目だけ斜め",
+      "【短編小説】一本目か二本目に",
+      "【短編小説】傘立てのあった場所"
+    ]
+  },
+  {
+    "date": "2026-06-22",
+    "theme": "衣替えのプリントを配りながら「もう夏？」と騒ぐ小4クラスに、担任が「今日から衣替えOKって書いてあるだけで、強制じゃないよ」と返した一言で、翌朝の半袖・長袖の比率が学級会より全員の個性を正直に出してしまった",
+    "theme_meta": {
+      "theme": "衣替えのプリントを配りながら「もう夏？」と騒ぐ小4クラスに、担任が「今日から衣替えOKって書いてあるだけで、強制じゃないよ」と返した一言で、翌朝の半袖・長袖の比率が学級会より全員の個性を正直に出してしまった",
+      "theme_type": "small_observation",
+      "tone": "cheerful_daily",
+      "character": "elementary_kid",
+      "setting": "classroom",
+      "season_motif": "summer_start",
+      "wordplay": true
+    },
+    "title": "【短編小説】強制じゃない、と先生は言った",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-22.md",
+    "char_count": 1262,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】強制じゃない、と先生は言った",
+      "【短編小説】ばらばらの長袖と半袖",
+      "【短編小説】スウェットの金田と、素直"
+    ]
+  },
+  {
+    "date": "2026-06-23",
+    "theme": "父の日のプレゼントを一緒に選んでいたとき、小4の娘が迷わず「これがいい」と指さした湯飲みに、亡くなった祖父が使っていたのと同じ柄が入っていた——郵便局の帰り道、傘を並べて歩きながらそのことを娘には言えないでいる。",
+    "theme_meta": {
+      "theme": "父の日のプレゼントを一緒に選んでいたとき、小4の娘が迷わず「これがいい」と指さした湯飲みに、亡くなった祖父が使っていたのと同じ柄が入っていた——郵便局の帰り道、傘を並べて歩きながらそのことを娘には言えないでいる。",
+      "theme_type": "object_centered",
+      "tone": "quiet_daily",
+      "character": "parent_of_kid",
+      "setting": "shopping_street",
+      "season_motif": "fathers_day"
+    },
+    "title": "【短編小説】紺の湯飲み",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-23.md",
+    "char_count": 1145,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】紺の湯飲み",
+      "【短編小説】「これがいい」と彩乃は言った",
+      "【短編小説】棚の隅の柄"
+    ]
+  },
+  {
+    "date": "2026-06-24",
+    "theme": "「粒あん派か？」と祖父に聞かれた大学生の孫が、実は自分でも決めていなかったことに気づく——梅雨の実家で、どら焼きを半分に割る前の三秒間。",
+    "theme_meta": {
+      "theme": "「粒あん派か？」と祖父に聞かれた大学生の孫が、実は自分でも決めていなかったことに気づく——梅雨の実家で、どら焼きを半分に割る前の三秒間。",
+      "theme_type": "concrete_topic",
+      "tone": "suspenseful",
+      "character": "college_student",
+      "setting": "grandparents_home",
+      "season_motif": "early_summer"
+    },
+    "title": "【短編小説】粒あんか、こしあんか",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-24.md",
+    "char_count": 1249,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】粒あんか、こしあんか",
+      "【短編小説】どら焼きを割りかけたまま",
+      "【短編小説】梅雨の実家とこしあん"
+    ]
+  },
+  {
+    "date": "2026-06-25",
+    "theme": "W杯中継がはじまった梅雨の夜、実家の母から「お父さんが昔ここで大騒ぎしてたのよ」と短いLINEが届く——今は離れて暮らす父に、折り返すかどうか、蒸し暑い台所で決めあぐねる。",
+    "theme_meta": {
+      "theme": "W杯中継がはじまった梅雨の夜、実家の母から「お父さんが昔ここで大騒ぎしてたのよ」と短いLINEが届く——今は離れて暮らす父に、折り返すかどうか、蒸し暑い台所で決めあぐねる。",
+      "theme_type": "relationship_quiet",
+      "tone": "quiet_daily",
+      "character": "young_worker",
+      "setting": "kitchen_table",
+      "season_motif": "rainy_season",
+      "current_topic_id": "20260619_wcup_family_memory",
+      "current_topic_headline": "W杯開幕、世代を超えて語られる『あの代表戦』の記憶"
+    },
+    "title": "【短編小説】ハートのスタンプ",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-25.md",
+    "char_count": 1035,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】ハートのスタンプ",
+      "【短編小説】入れ、と父は言っていた",
+      "【短編小説】ぬるい水と、後半戦"
+    ]
+  },
+  {
+    "date": "2026-06-26",
+    "theme": "本屋のレジ前に毎週火曜だけ現れる小学生が、今週は来なかった——棚に差し戻し忘れた一冊が、開いたままカウンター脇に立てかけてある。アルバイトの店員は、その子の顔をそこまで思い出せない。",
+    "theme_meta": {
+      "theme": "本屋のレジ前に毎週火曜だけ現れる小学生が、今週は来なかった——棚に差し戻し忘れた一冊が、開いたままカウンター脇に立てかけてある。アルバイトの店員は、その子の顔をそこまで思い出せない。",
+      "theme_type": "stranger_encounter",
+      "tone": "mystery_light",
+      "character": "part_time_worker",
+      "setting": "bookstore",
+      "season_motif": "none",
+      "wordplay": true
+    },
+    "title": "【短編小説】カブトムシのページ",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-26.md",
+    "char_count": 1234,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】カブトムシのページ",
+      "【短編小説】開いたままの昆虫図鑑",
+      "【短編小説】火曜日だけじゃなかった"
+    ]
+  },
+  {
+    "date": "2026-06-27",
+    "theme": "美容室の鏡越しに「お父さんに似てきたね」と言われた中学生が「似てないし」と返す——カットが終わるまでの三十分、挟まれる世間話のたびに少しずつ答えが変わっていく。",
+    "theme_meta": {
+      "theme": "美容室の鏡越しに「お父さんに似てきたね」と言われた中学生が「似てないし」と返す——カットが終わるまでの三十分、挟まれる世間話のたびに少しずつ答えが変わっていく。",
+      "theme_type": "relationship_quiet",
+      "tone": "dialogue_focused",
+      "character": "middle_school_student",
+      "setting": "hair_salon",
+      "season_motif": "fathers_day"
+    },
+    "title": "【短編小説】お任せします",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-27.md",
+    "char_count": 1286,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】お任せします",
+      "【短編小説】似てないし",
+      "【短編小説】顔見るだけで充分だから"
+    ]
+  },
+  {
+    "date": "2026-06-28",
+    "theme": "父が入院して三週間、冷蔵庫の納豆を誰も食べなくなった——母は「あの人しか食べないから」と言って買いに行かず、帰省した息子は棚に残った空のカップをゴミ箱に入れるかどうか、台所でしばらく動けない。",
+    "theme_meta": {
+      "theme": "父が入院して三週間、冷蔵庫の納豆を誰も食べなくなった——母は「あの人しか食べないから」と言って買いに行かず、帰省した息子は棚に残った空のカップをゴミ箱に入れるかどうか、台所でしばらく動けない。",
+      "theme_type": "concrete_topic",
+      "tone": "serious",
+      "character": "young_adult_child",
+      "setting": "kitchen_table",
+      "season_motif": "early_summer"
+    },
+    "title": "【短編小説】洗われた納豆のカップ",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-28.md",
+    "char_count": 1226,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】洗われた納豆のカップ",
+      "【短編小説】カップを、とりあえずそこに",
+      "【短編小説】納豆だけ買いに行っていない"
+    ]
+  },
+  {
+    "date": "2026-06-29",
+    "theme": "塾の自習室で毎晩となりに座っていた子が、今日だけいない——返し忘れていた宿題プリントを、席の端に置くかどうか、シャーペンを持ったまま考えた",
+    "theme_meta": {
+      "theme": "塾の自習室で毎晩となりに座っていた子が、今日だけいない——返し忘れていた宿題プリントを、席の端に置くかどうか、シャーペンを持ったまま考えた",
+      "theme_type": "small_observation",
+      "tone": "quiet_daily",
+      "character": "middle_school_student",
+      "setting": "juku_room",
+      "season_motif": "rainy_season",
+      "wordplay": true
+    },
+    "title": "【短編小説】佐藤、と書いてある",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-29.md",
+    "char_count": 1235,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】佐藤、と書いてある",
+      "【短編小説】鞄の底のプリント",
+      "【短編小説】置く、置かない、置く"
+    ]
+  },
+  {
+    "date": "2026-06-30",
+    "theme": "薬局の待合で、孫に「おじいちゃんのお薬手帳、また色が変わったね」と言われた老人が「もう六冊目か」と返す——聞こえていたはずの薬剤師が番号を呼ぶタイミングをほんの少し遅らせる",
+    "theme_meta": {
+      "theme": "薬局の待合で、孫に「おじいちゃんのお薬手帳、また色が変わったね」と言われた老人が「もう六冊目か」と返す——聞こえていたはずの薬剤師が番号を呼ぶタイミングをほんの少し遅らせる",
+      "theme_type": "generation_gap",
+      "tone": "dialogue_focused",
+      "character": "elderly_with_grandchild",
+      "setting": "pharmacy",
+      "season_motif": "none"
+    },
+    "title": "【短編小説】緑のお薬手帳",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-06-30.md",
+    "char_count": 1431,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】緑のお薬手帳",
+      "【短編小説】六冊目の緑",
+      "【短編小説】黄色はまだない"
+    ]
+  },
+  {
+    "date": "2026-07-01",
+    "theme": "図書館の返却カウンターで傘を相合いにするか迷った三秒間、相手の横顔がまだ頭にあって、雨が止んでいることに気づくのが遅れた",
+    "theme_meta": {
+      "theme": "図書館の返却カウンターで傘を相合いにするか迷った三秒間、相手の横顔がまだ頭にあって、雨が止んでいることに気づくのが遅れた",
+      "theme_type": "stranger_encounter",
+      "tone": "romance",
+      "character": "young_worker",
+      "setting": "library",
+      "season_motif": "rainy_season"
+    },
+    "title": "【短編小説】三秒の青い傘",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-07-01.md",
+    "char_count": 942,
+    "warnings": [
+      "文字数不足: 942字（最低1000字）",
+      "禁止表現（末尾）: やかんを火にかけて、コートを脱いで、窓の外を見た。雨上がりの..."
+    ],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】三秒の青い傘",
+      "【短編小説】傘立ての奥で倒れていた",
+      "【短編小説】雨が止んでいた、途中から"
+    ]
+  },
+  {
+    "date": "2026-07-02",
+    "theme": "梅雨入り前日から公園の砂場に誰かのスコップが刺さったままで、一週間経っても消えない——毎朝ベンチに座る老人だけがその向きを、月曜より少し変わっていることに気づいている",
+    "theme_meta": {
+      "theme": "梅雨入り前日から公園の砂場に誰かのスコップが刺さったままで、一週間経っても消えない——毎朝ベンチに座る老人だけがその向きを、月曜より少し変わっていることに気づいている",
+      "theme_type": "small_observation",
+      "tone": "slightly_strange",
+      "character": "elderly_solo",
+      "setting": "childrens_park",
+      "season_motif": "early_summer"
+    },
+    "title": "【短編小説】赤いスコップの向き",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-07-02.md",
+    "char_count": 1107,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "【短編小説】赤いスコップの向き",
+      "【短編小説】スコップが刺さったまま",
+      "【短編小説】白い空と砂場の話"
+    ]
+  }
+]

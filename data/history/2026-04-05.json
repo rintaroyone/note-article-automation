@@ -1,0 +1,25 @@
+{
+  "date": "2026-04-05",
+  "title": "針の夏",
+  "theme": "祖母の家の時計が、今もずっと同じ時間で止まっている——誰も直さないまま夏",
+  "theme_candidates": [
+    "祖母の家の時計が、今もずっと同じ時間で止まっている——誰も直さないまま夏",
+    "常連だった喫茶店が来週閉まると知った、いつもの木曜日——最後の一杯を頼めない",
+    "子どもの描いた絵を、いつの間にか冷蔵庫から外していた——秋のある朝気づく",
+    "引き出しの奥に、送らなかった暑中見舞いがある——宛名だけ書いた葉書一枚",
+    "退職した同僚の席に、新しい人が今日から座っている——マグカップだけ変わらない"
+  ],
+  "title_candidates": [
+    "針の夏",
+    "止まり木",
+    "来年も来ていいよ"
+  ],
+  "char_count": 1073,
+  "warnings": [],
+  "status": "published_draft",
+  "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-05.md",
+  "draft_path": "/Users/milintailang/Desktop/Note Article/data/drafts/2026-04-05_draft.md",
+  "revised_path": "/Users/milintailang/Desktop/Note Article/data/drafts/2026-04-05_revised.md",
+  "elapsed_seconds": 215.1,
+  "auto_mode": true
+}

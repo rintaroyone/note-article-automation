@@ -1,0 +1,86 @@
+{
+  "_description": "物語のトーン（温度・ジャンル感）の分類。theme_typeとは別軸で、書き味の方向性を決める。",
+  "_usage": "7本まとめて生成するときに、コード側がスロットへ事前割当する。1本生成では指定なしでよい。bucketは配分カテゴリ（quiet/concrete/playful/varied）、warmthは温度感（cool/neutral/warm）で、run_batch.pyの配分ロジックが隣接スロットに同じ温度感が並ばないよう参照する。",
+  "tones": [
+    {
+      "id": "quiet_daily",
+      "label": "静かな日常",
+      "bucket": "quiet",
+      "warmth": "cool",
+      "summary": "日常の中の小さな揺れを、静かに余韻を残して描く。これまでの基本トーン",
+      "guideline": "派手な転換は不要。情景と間で見せる。湿りすぎない。最大2本までに抑える"
+    },
+    {
+      "id": "cheerful_daily",
+      "label": "元気な日常",
+      "bucket": "varied",
+      "warmth": "warm",
+      "summary": "明るめのテンポと前向きな気配。読後にふっと顔がゆるむような着地",
+      "guideline": "押し付けがましいポジティブにしない。湿っぽさを排し、軽快なリズムで進める"
+    },
+    {
+      "id": "romance",
+      "label": "恋愛系",
+      "bucket": "varied",
+      "warmth": "warm",
+      "summary": "片想い・関係の始まり/終わり・既婚者の細部など、恋愛感情の小さな機微",
+      "guideline": "ベタな展開を避ける。告白成功/失敗の二択にしない。関係の中の質感を見せる"
+    },
+    {
+      "id": "serious",
+      "label": "シリアス",
+      "bucket": "varied",
+      "warmth": "cool",
+      "summary": "やや深刻なテーマ（介護・離別・進路の重さなど）を正面から扱う",
+      "guideline": "事件性に頼らない。淡々と筋を通し、湿っぽい美文調にしない。救いは無理に作らない"
+    },
+    {
+      "id": "suspenseful",
+      "label": "ハラハラ系",
+      "bucket": "varied",
+      "warmth": "neutral",
+      "summary": "小さな緊張感・時間制限・見つかるかどうか、のような心拍を上げる場面",
+      "guideline": "事件・犯罪・暴力は扱わない。日常の中の小さなスリル（待ち合わせ・告白前・締切）に絞る"
+    },
+    {
+      "id": "slightly_strange",
+      "label": "少し不思議",
+      "bucket": "varied",
+      "warmth": "cool",
+      "summary": "日常に紛れた小さな不思議。説明しきらず、余白として残す",
+      "guideline": "SF/ファンタジーの設定は使わない。仕組みの説明をしない。一度きりの違和感で十分"
+    },
+    {
+      "id": "dialogue_focused",
+      "label": "会話劇",
+      "bucket": "varied",
+      "warmth": "neutral",
+      "summary": "二人〜三人の会話で押し切る短編。地の文は最小限",
+      "guideline": "会話で関係性と背景を立ち上げる。説明会話は避け、噛み合いとズレで見せる"
+    },
+    {
+      "id": "gag_light",
+      "label": "ギャグ寄り",
+      "bucket": "playful",
+      "warmth": "warm",
+      "summary": "クスッと笑える軽さ。シュールでも嫌味にならない",
+      "guideline": "下ネタ・人を貶す笑いは避ける。最後は少し優しい着地にする。すべりに自覚を持つ"
+    },
+    {
+      "id": "ensemble",
+      "label": "群像劇",
+      "bucket": "playful",
+      "warmth": "neutral",
+      "summary": "複数の人物の視点を短く重ねる。一人の主人公に絞らない",
+      "guideline": "視点切替は2〜3人まで。各視点を短く。最後に小さく交差させる"
+    },
+    {
+      "id": "mystery_light",
+      "label": "ちょいミステリ",
+      "bucket": "playful",
+      "warmth": "cool",
+      "summary": "小さな謎が解ける、または解けないまま終わる",
+      "guideline": "事件性は最小限。日常の謎（消えた傘・繰り返される偶然）に絞る。種明かしを押し付けない"
+    }
+  ]
+}

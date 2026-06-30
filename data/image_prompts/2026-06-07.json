@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A vending machine standing in bright May sunlight near a university gate, casting a soft rectangular shadow on the pavement. Two columns of water bottles visible through the machine's display panel, slightly reflective. A single clear plastic water bottle rests in the foreground on the ground or held loosely at waist level by unseen hands, catching the afternoon light. The background is softly blurred — a concrete wall, gentle tree shadows, quiet campus atmosphere. Warm pale light with a faint haze. No faces visible. The composition is wide and horizontal, with generous empty space on the left side for text overlay. Colors are muted: faded silver, pale sky blue, soft white, light concrete gray. The mood is quiet, slightly restless, tenderly ordinary. Photorealistic with a painterly softness, low saturation, gentle contrast. Shallow depth of field. The scene feels like a moment paused between two people, suspended in ordinary afternoon light.",
+  "style_notes_ja": "自販機の「水が二列」というさりげない描写を中心に据え、五月の日差しと静けさの中に漂う淡い感情の揺れを、物と光だけで表現する。語りすぎず、余白に感情を委ねる構図。",
+  "motifs": [
+    "自動販売機",
+    "ペットボトルの水",
+    "五月の日差し",
+    "影と涼しさ",
+    "余白"
+  ],
+  "palette": [
+    "pale sky blue",
+    "faded silver",
+    "soft white",
+    "light concrete gray",
+    "warm haze"
+  ],
+  "time_of_day": "midday",
+  "composition": "wide horizontal with generous left negative space",
+  "generated_at": "2026-05-26T22:21:49",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-07.md"
+}

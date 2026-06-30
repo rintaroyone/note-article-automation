@@ -1,0 +1,281 @@
+[
+  {
+    "theme": "父が末期の診断を受けたその夜、母が夕食に「うどんかそばか」と聞いてくる——父は迷わず「うどん」と言い、母はいつものように打った。何も変わらないふりをするための、あの問いだったと気づいたのは帰りの新幹線の中だった。",
+    "theme_type": "concrete_topic",
+    "tone": "serious",
+    "character": "adult_child_of_elderly",
+    "setting": "kitchen_table",
+    "season_motif": "none",
+    "date": "2026-05-13"
+  },
+  {
+    "theme": "四月から一人暮らしを始めた大学一年生が、連休明けに初めてスーパーで迷子になる——何が食べたいか、もうわからなくなっている",
+    "theme_type": "transition_moment",
+    "tone": "quiet_daily",
+    "character": "college_freshman",
+    "setting": "supermarket",
+    "season_motif": "may_slump",
+    "date": "2026-05-13"
+  },
+  {
+    "theme": "砂場でこしらえた山を隣の子が崩してしまった——保護者同士は「大丈夫ですよ」と言い合うが、子どもは崩されたものを黙ってもう一度積み始める。初夏の風が砂をさらっていく公園で、親の「大丈夫」と子の「大丈夫じゃない」がすれ違う",
+    "theme_type": "generation_gap",
+    "tone": "quiet_daily",
+    "character": "parent_of_toddler",
+    "setting": "childrens_park",
+    "season_motif": "early_summer",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "同じゼミの先輩に頼まれたノートを届けに行く途中、返すときの自分の声がいつもより一音低くなっているのに気づいてしまう——初夏の日差しの中、キャンパスの自販機前でちょうど正しい距離がわからなくなる。",
+    "theme_type": "relationship_quiet",
+    "tone": "romance",
+    "character": "university_student",
+    "setting": "campus",
+    "season_motif": "early_summer",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "入院中の父から「退院の日に迎えに来なくていい」と電話がある——五月の終わり、娘はその言葉を断りとして受け取っていいのか、それとも遠慮として受け取るべきか、夜中まで決めきれない。",
+    "theme_type": "relationship_quiet",
+    "tone": "serious",
+    "character": "adult_daughter",
+    "setting": "apartment",
+    "season_motif": "none",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "衣替えで出した夏制服が去年より袖が短くて、中2の女子がこっそり親に言わずに自分で詰め替えようとして、結局うまくいかない——放課後の家庭科室で、同じ悩みを抱えた別のクラスの子と鉢合わせする",
+    "theme_type": "small_observation",
+    "tone": "cheerful_daily",
+    "character": "middle_school_student",
+    "setting": "classroom",
+    "season_motif": "clothes_change",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "郵便局の番号札を引いた瞬間、前の老人と同じ番号だったことに気づく——窓口の女性が「お間違えですか」と言い、老人はもう椅子に深く座ってしまっている。初夏の窓から光が入ってくる待合で、声をかけるかどうかを誰も決めきれない。",
+    "theme_type": "stranger_encounter",
+    "tone": "quiet_daily",
+    "character": "elderly_solo",
+    "setting": "post_office",
+    "season_motif": "early_summer",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "「粒あんかこしあんか」——和菓子屋バイトの高校生が母の日の贈り物を選ぶ客に迷われ続け、最後に自分の母親の好みを思い出してしまう。初夏の日差しの中、包みを渡したあとだけ少し速歩きになった",
+    "theme_type": "concrete_topic",
+    "tone": "cheerful_daily",
+    "character": "high_school_student",
+    "setting": "wagashi_shop",
+    "season_motif": "mothers_day",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "ピアノ教室の発表会で、先生に「好きに弾いていい」と言われた小3の男子が、楽譜を無視して自分だけのメロディを弾き始める——後ろの席で渋い顔をこらえていた父親が、最後の音が消えた瞬間だけ、拍手を一番早く始めてしまう。",
+    "theme_type": "small_observation",
+    "tone": "cheerful_daily",
+    "character": "elementary_kid",
+    "setting": "concert_hall",
+    "season_motif": "none",
+    "current_topic_id": "20260524_payam_method_hits_the_right_not",
+    "current_topic_headline": "\"Payam Method\" hits the right note with piano students, making music education fun and accessible for kids - CBS News",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "床屋の順番待ちで読む雑誌が一冊もなく、仕方なく隣の小3男子と喋り続けていたら、帰り際に「おじさん、髪型ちっとも変わってなかったね」と言われた社会人——帰り道だけ少しだけ歩くのが速い",
+    "theme_type": "stranger_encounter",
+    "tone": "gag_light",
+    "character": "young_worker",
+    "setting": "barbershop",
+    "season_motif": "may_fatigue",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "五月の終わり、小3の女子が学校帰りに「うちの道、曲がり角が一個増えた」と言い張る——地図にも記憶にもない曲がり角が、その日だけ確かに存在した気がして、次の朝には消えている。",
+    "theme_type": "small_observation",
+    "tone": "slightly_strange",
+    "character": "elementary_kid",
+    "setting": "residential_street",
+    "season_motif": "may_end",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "プレゼントはその場で開けるか持ち帰るか——好きな人から誕生日に渡されたものを、帰りのバスの中でやっと開けた新人OLが、包みの折り目に気づいて一度だけ押し直す。",
+    "theme_type": "concrete_topic",
+    "tone": "romance",
+    "character": "young_worker",
+    "setting": "bus_stop",
+    "season_motif": "early_summer",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "薬局の待合で番号札を握ったまま、ひとり暮らしの老女がお薬手帳の日付を何度も確かめている——声をかけようとしたパートの女性が、呼ばれる番号がいつまでも進まないことに気づく",
+    "theme_type": "relationship_quiet",
+    "tone": "quiet_daily",
+    "character": "elderly_solo",
+    "setting": "pharmacy",
+    "season_motif": "none",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "大手制作会社を辞めて、自宅のクローゼット前でYouTubeチャンネルを始めた48歳の元テレビディレクターが、最初の動画をアップした夜に中学生の息子から「再生数、3だよ」と言われて——五月の夜風が入った台所で、父と息子がはじめて同じ画面を並んで見る。",
+    "theme_type": "generation_gap",
+    "tone": "cheerful_daily",
+    "character": "mid_career_worker",
+    "setting": "kitchen_table",
+    "season_motif": "golden_week",
+    "current_topic_id": "20260525_colbert_s_next_act_ex_late_show",
+    "current_topic_headline": "Colbert’s Next Act?: Ex-‘Late Show’ Host’s New YouTube Channel Way More Interesting Than BS That CBS Tried To Quash His Public Access Special - Deadline",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "進路調査票の提出が今日の午前中締め切りで、中3の男子が家を出る直前にまだ空白のままの「志望校」欄に気づく——自転車で飛ばす十分間、信号のたびに止まるたびに、書く文字がひとつずつ浮かんでは消える。",
+    "theme_type": "transition_moment",
+    "tone": "suspenseful",
+    "character": "junior_high_student",
+    "setting": "town_street",
+    "season_motif": "may_final_week",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "好きな人から借りた傘を翌日返すとき、折り目がひとつ増えていることに彼が気づいているかどうかを、渡す瞬間の表情で測ろうとする高校生——初夏の昇降口、傘立ての前で三秒だけ迷う。",
+    "theme_type": "relationship_quiet",
+    "tone": "romance",
+    "character": "high_school_student",
+    "setting": "school_entrance",
+    "season_motif": "early_summer",
+    "date": "2026-05-26"
+  },
+  {
+    "theme": "期末テスト初日の朝、答案用紙を机に置いた瞬間、自分の消しゴムだけないことに気づいた中3の男子——梅雨の蒸し暑い教室で、隣に借りるかどうかを三分間考え続ける",
+    "theme_type": "transition_moment",
+    "tone": "suspenseful",
+    "character": "junior_high_student",
+    "setting": "classroom",
+    "season_motif": "rainy_season",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "梅雨入り直前の放課後、返すタイミングを逃し続けていた傘を今日こそ渡そうとした高校生の女子が、相手がすでに新しい傘を持っているのを昇降口で見てしまう——必要とされなくなったものを、それでも差し出すかどうか、雨の匂いの中で三秒迷う。",
+    "theme_type": "object_centered",
+    "tone": "romance",
+    "character": "high_school_student",
+    "setting": "school_entrance",
+    "season_motif": "rainy_season",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "バス停の屋根の下、雨宿りしていたひとり暮らしの老女が「この傘立て、昔から三本目だけ少し斜め」と言う——帰りに確かめようとした接客業の若者は、そのバス停に傘立てなど最初からなかったことを思い出す。",
+    "theme_type": "small_observation",
+    "tone": "slightly_strange",
+    "character": "elderly_solo",
+    "setting": "bus_stop",
+    "season_motif": "rainy_season",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "衣替えのプリントを配りながら「もう夏？」と騒ぐ小4クラスに、担任が「今日から衣替えOKって書いてあるだけで、強制じゃないよ」と返した一言で、翌朝の半袖・長袖の比率が学級会より全員の個性を正直に出してしまった",
+    "theme_type": "small_observation",
+    "tone": "cheerful_daily",
+    "character": "elementary_kid",
+    "setting": "classroom",
+    "season_motif": "summer_start",
+    "wordplay": true,
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "父の日のプレゼントを一緒に選んでいたとき、小4の娘が迷わず「これがいい」と指さした湯飲みに、亡くなった祖父が使っていたのと同じ柄が入っていた——郵便局の帰り道、傘を並べて歩きながらそのことを娘には言えないでいる。",
+    "theme_type": "object_centered",
+    "tone": "quiet_daily",
+    "character": "parent_of_kid",
+    "setting": "shopping_street",
+    "season_motif": "fathers_day",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "「粒あん派か？」と祖父に聞かれた大学生の孫が、実は自分でも決めていなかったことに気づく——梅雨の実家で、どら焼きを半分に割る前の三秒間。",
+    "theme_type": "concrete_topic",
+    "tone": "suspenseful",
+    "character": "college_student",
+    "setting": "grandparents_home",
+    "season_motif": "early_summer",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "W杯中継がはじまった梅雨の夜、実家の母から「お父さんが昔ここで大騒ぎしてたのよ」と短いLINEが届く——今は離れて暮らす父に、折り返すかどうか、蒸し暑い台所で決めあぐねる。",
+    "theme_type": "relationship_quiet",
+    "tone": "quiet_daily",
+    "character": "young_worker",
+    "setting": "kitchen_table",
+    "season_motif": "rainy_season",
+    "current_topic_id": "20260619_wcup_family_memory",
+    "current_topic_headline": "W杯開幕、世代を超えて語られる『あの代表戦』の記憶",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "本屋のレジ前に毎週火曜だけ現れる小学生が、今週は来なかった——棚に差し戻し忘れた一冊が、開いたままカウンター脇に立てかけてある。アルバイトの店員は、その子の顔をそこまで思い出せない。",
+    "theme_type": "stranger_encounter",
+    "tone": "mystery_light",
+    "character": "part_time_worker",
+    "setting": "bookstore",
+    "season_motif": "none",
+    "wordplay": true,
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "美容室の鏡越しに「お父さんに似てきたね」と言われた中学生が「似てないし」と返す——カットが終わるまでの三十分、挟まれる世間話のたびに少しずつ答えが変わっていく。",
+    "theme_type": "relationship_quiet",
+    "tone": "dialogue_focused",
+    "character": "middle_school_student",
+    "setting": "hair_salon",
+    "season_motif": "fathers_day",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "父が入院して三週間、冷蔵庫の納豆を誰も食べなくなった——母は「あの人しか食べないから」と言って買いに行かず、帰省した息子は棚に残った空のカップをゴミ箱に入れるかどうか、台所でしばらく動けない。",
+    "theme_type": "concrete_topic",
+    "tone": "serious",
+    "character": "young_adult_child",
+    "setting": "kitchen_table",
+    "season_motif": "early_summer",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "塾の自習室で毎晩となりに座っていた子が、今日だけいない——返し忘れていた宿題プリントを、席の端に置くかどうか、シャーペンを持ったまま考えた",
+    "theme_type": "small_observation",
+    "tone": "quiet_daily",
+    "character": "middle_school_student",
+    "setting": "juku_room",
+    "season_motif": "rainy_season",
+    "wordplay": true,
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "薬局の待合で、孫に「おじいちゃんのお薬手帳、また色が変わったね」と言われた老人が「もう六冊目か」と返す——聞こえていたはずの薬剤師が番号を呼ぶタイミングをほんの少し遅らせる",
+    "theme_type": "generation_gap",
+    "tone": "dialogue_focused",
+    "character": "elderly_with_grandchild",
+    "setting": "pharmacy",
+    "season_motif": "none",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "図書館の返却カウンターで傘を相合いにするか迷った三秒間、相手の横顔がまだ頭にあって、雨が止んでいることに気づくのが遅れた",
+    "theme_type": "stranger_encounter",
+    "tone": "romance",
+    "character": "young_worker",
+    "setting": "library",
+    "season_motif": "rainy_season",
+    "date": "2026-06-07"
+  },
+  {
+    "theme": "梅雨入り前日から公園の砂場に誰かのスコップが刺さったままで、一週間経っても消えない——毎朝ベンチに座る老人だけがその向きを、月曜より少し変わっていることに気づいている",
+    "theme_type": "small_observation",
+    "tone": "slightly_strange",
+    "character": "elderly_solo",
+    "setting": "childrens_park",
+    "season_motif": "early_summer",
+    "date": "2026-06-07"
+  }
+]

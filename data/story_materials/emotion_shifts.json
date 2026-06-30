@@ -1,0 +1,24 @@
+{
+  "_description": "感情の揺れ集。物語の核となる小さな心の動き。短編で扱える粒度に絞る。",
+  "_usage": "theme-pickerが組み合わせのスロットとして参照。fiction-writerは『この感情を直接書かずに行動と情景で見せる』ことを心がける。",
+  "shifts": [
+    {"id": "small_relief", "label": "小さな安堵", "hint": "気にしていた何かが、思ったより悪くなかったとわかる瞬間"},
+    {"id": "uneasy_quiet", "label": "静かな違和感", "hint": "言葉にできないけれど、何かが少しおかしい"},
+    {"id": "missed_word", "label": "言いそびれた後悔", "hint": "言うべきだった一言を、言えないまま見送る"},
+    {"id": "delayed_understanding", "label": "遅れてくる理解", "hint": "あのときの態度の意味が、いま頃わかる"},
+    {"id": "found_warmth", "label": "ふとした温もり", "hint": "他人の小さな善意に、思いのほか救われる"},
+    {"id": "letting_go", "label": "手放しの寂しさ", "hint": "もう戻らないものに、自分から区切りをつける"},
+    {"id": "miscommunication", "label": "勘違いの判明", "hint": "ずっと思い込んでいたことが、軽くひっくり返る"},
+    {"id": "mild_envy", "label": "わずかな羨望", "hint": "他人の幸せに、嫉妬未満の影が差す"},
+    {"id": "guilt_left_over", "label": "罪悪感の残り", "hint": "自分の判断が誰かを傷つけたかもしれない感覚"},
+    {"id": "quiet_pride", "label": "静かな誇り", "hint": "誰にも言わないけれど、今日の自分は悪くなかった"},
+    {"id": "loneliness_among_people", "label": "人混みの孤独", "hint": "周りに人がいるのに、ふと自分だけ取り残される感じ"},
+    {"id": "tenderness", "label": "ひそかな愛おしさ", "hint": "言葉にしないままの、相手への小さな気持ち"},
+    {"id": "stiff_distance", "label": "ぎこちない距離", "hint": "気を遣いすぎて、本当の話ができない"},
+    {"id": "almost_forgiveness", "label": "許しかけた気持ち", "hint": "完全には許せないけれど、もういいかと思える瞬間"},
+    {"id": "forgotten_oneself", "label": "自分を見失う一瞬", "hint": "ずっとやってきたことを、なぜやってるのかわからなくなる"},
+    {"id": "bittersweet_recognition", "label": "ほろ苦い気づき", "hint": "前の自分にはもう戻れないと、はっきり感じる"},
+    {"id": "small_courage", "label": "ささやかな勇気", "hint": "声をかける／立ち止まる／断る、ごく小さな決断"},
+    {"id": "gratitude_unsaid", "label": "言えない感謝", "hint": "ありがとうと言うには照れる、それでも残る気持ち"}
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "date": "2026-04-08",
+    "theme": "転勤初日の朝、乗り換えに迷って一本遅い電車に乗った——見知らぬ車窓に、去年まで毎日歩いた道と同じ並木が映っていた",
+    "title": "八月の並木道",
+    "output_path": "output/2026-04-08.md",
+    "char_count": 1088,
+    "status": "generated",
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-09",
+    "theme": "娘が進学で家を出た翌朝、いつもより静かな食卓に二人分の箸を並べてしまった——母は何も言わず、一膳だけそっと戻した",
+    "title": "三膳",
+    "output_path": "output/2026-04-09.md",
+    "char_count": 1227,
+    "status": "generated",
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-10",
+    "theme": "傘を忘れた帰り道、軒先で雨宿りしていたら隣に見知らぬ老人が立っていて、ふたりで黙ったまま雨があがるのを待った",
+    "title": "庇の下",
+    "output_path": "output/2026-04-10.md",
+    "char_count": 1075,
+    "status": "generated",
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-11",
+    "theme": "毎春そこで立ち止まって桜の写真を撮っていた友人が、今年は別の街にいる——シャッターを押す前に、少しだけ間があいた",
+    "title": "余白の取り方",
+    "output_path": "output/2026-04-11.md",
+    "char_count": 978,
+    "warnings": ["文字数不足: 978字（最低1000字）"],
+    "status": "generated",
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-12",
+    "theme": "引っ越してきたアパートの前の住人が、郵便受けに一枚だけ桜の花びらを残していった——誰かの春が、終わったところから自分の春が始まった",
+    "title": "花びらの前の人",
+    "output_path": "output/2026-04-12.md",
+    "char_count": 1003,
+    "status": "generated",
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-13",
+    "theme": "子どものころ毎日一緒に通学した路地を、大人になった今日ひとりで通り抜けた——足音がひとつだけなのに、なぜか二人分に聞こえた",
+    "title": "遅いんだよ",
+    "output_path": "output/2026-04-13.md",
+    "char_count": 1129,
+    "status": "generated",
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-14",
+    "theme": "新しい職場の同僚と初めて帰り道が重なった——話すことが見つからないまま、ふたりで同じ雨の匂いをただ吸っていた",
+    "title": "雨のあと、南口",
+    "output_path": "output/2026-04-14.md",
+    "char_count": 1011,
+    "status": "generated",
+    "note_status": "saved"
+  }
+]

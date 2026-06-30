@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A small sandy mound built in a sandbox, partially collapsed on one side, seen from a low angle close to the ground. Soft afternoon light filters through the air, casting gentle shadows across the uneven sand surface. A child's small plastic shovel rests near the mound. The sandbox edge is visible in the lower foreground. Blurred background suggests a park setting with faint greenery. The mood is quiet and tender, neither hopeful nor defeated. A faint warmth in the light hints at late May. Muted earthy tones — pale sand, dusty beige, soft warm shadow. The image leans slightly painterly with subtle texture, low saturation, gentle contrast. Wide horizontal composition with generous negative space on the right side or upper portion, suitable for overlaying soft text. No faces, no dramatic gestures. The focus is entirely on the imperfect, half-rebuilt mound of sand and the small shovel beside it.",
+  "style_notes_ja": "山が崩れてもまた積もうとする小さな意志を、砂と道具だけで静かに表現する。大人と子どもの言葉にならない連帯を、ローアングルの砂の質感と柔らかい光で示唆する。",
+  "motifs": [
+    "砂の山（崩れかけ）",
+    "子どものスコップ",
+    "砂場の縁",
+    "五月の午後の光",
+    "影"
+  ],
+  "palette": [
+    "pale sand",
+    "dusty beige",
+    "warm shadow",
+    "soft amber",
+    "muted sage"
+  ],
+  "time_of_day": "late afternoon",
+  "composition": "low-angle wide horizontal with right negative space",
+  "generated_at": "2026-05-26T22:21:39",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-06.md"
+}

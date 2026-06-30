@@ -1,0 +1,181 @@
+{
+  "_description": "短編に着地させやすい『現実の具体テーマ』集。論争・分かれ目・身近な選択を扱う。テーマtypeとセットで使う。",
+  "_usage": "theme-pickerが組み合わせの候補として参照。各テーマには『どこで起きそうか』『誰がぶつかりそうか』のヒント付き。",
+  "themes": [
+    {
+      "id": "kinoko_takenoko",
+      "title": "きのこの山 vs たけのこの里",
+      "domain": "food_preference",
+      "stage_hint": "コンビニのレジ前、職場の差し入れ、家族の買い置き",
+      "tension_hint": "『どっち派？』が、ささやかな分断や仲間意識として現れる"
+    },
+    {
+      "id": "egg_seasoning",
+      "title": "目玉焼きに何をかけるか",
+      "domain": "food_preference",
+      "stage_hint": "実家の朝食、同棲先の台所、定食屋",
+      "tension_hint": "醤油・ソース・塩・ケチャップ。家庭の文化が透ける"
+    },
+    {
+      "id": "anko_type",
+      "title": "粒あんかこしあんか",
+      "domain": "food_preference",
+      "stage_hint": "和菓子屋、商店街、法事の帰り、祖父母の家",
+      "tension_hint": "好みの違いが、何となく世代やルーツの話になる"
+    },
+    {
+      "id": "mac_or_macd",
+      "title": "マック or マクド",
+      "domain": "language_dialect",
+      "stage_hint": "出張先、引っ越し先、地方から来た同僚との雑談",
+      "tension_hint": "言い方ひとつで『よそ者感』『地元感』が露見する"
+    },
+    {
+      "id": "last_one",
+      "title": "最後の一個（遠慮の塊）",
+      "domain": "social_etiquette",
+      "stage_hint": "オフィスのお菓子、家族の食卓、合コン、教室の差し入れ",
+      "tension_hint": "誰が最後の一個を取るか／取らないかで、関係性が見える"
+    },
+    {
+      "id": "thumbs_vs_heart",
+      "title": "Slack/Teamsで👍と❤️をどう使い分けるか",
+      "domain": "communication",
+      "stage_hint": "リモートワーク、新しい職場のチャット、後輩との雑談",
+      "tension_hint": "些細な絵文字選びが、距離感や年齢差を露わにする"
+    },
+    {
+      "id": "period_message",
+      "title": "句点で終わるメッセージは怖いか",
+      "domain": "communication",
+      "stage_hint": "LINE、職場チャット、親からのメッセージ",
+      "tension_hint": "世代やリテラシーの違いが、文末ひとつに表れる"
+    },
+    {
+      "id": "male_female_friendship",
+      "title": "男女の友情は成立するか",
+      "domain": "relationships",
+      "stage_hint": "大学の食堂、結婚式の二次会、子どもの卒業式",
+      "tension_hint": "自分のなかの『建前』と『本音』が試される瞬間"
+    },
+    {
+      "id": "okonomi_sauce",
+      "title": "お好み焼きはおかずか主食か",
+      "domain": "food_preference",
+      "stage_hint": "実家の食卓、出張先の食堂、パートナーとの初めての家ごはん",
+      "tension_hint": "ご飯を一緒に出すか出さないかで、ふるさとが顔を出す"
+    },
+    {
+      "id": "udon_or_soba",
+      "title": "うどん派かそば派か",
+      "domain": "food_preference",
+      "stage_hint": "立ち食い店、駅ナカ、年越し、出張先",
+      "tension_hint": "選び続けてきた『いつもの方』に、その人の癖が出る"
+    },
+    {
+      "id": "natto_taste",
+      "title": "納豆の食べ方（タレ・からし・卵・ねぎ）",
+      "domain": "food_preference",
+      "stage_hint": "朝食、寮、合宿、義実家",
+      "tension_hint": "混ぜる回数や薬味の有無で、育った家が透ける"
+    },
+    {
+      "id": "rice_in_soup",
+      "title": "味噌汁にご飯を入れるか",
+      "domain": "food_preference",
+      "stage_hint": "祖父母の家、義実家、職場の食堂",
+      "tension_hint": "食べ方の違いを口に出すか、黙って見ているか"
+    },
+    {
+      "id": "umbrella_share",
+      "title": "傘に入れてもらう距離感",
+      "domain": "social_etiquette",
+      "stage_hint": "駅前、コンビニの軒先、学校帰り",
+      "tension_hint": "誰の傘に入るか／入れるかで、関係が一段だけ動く"
+    },
+    {
+      "id": "tip_or_no_tip",
+      "title": "心づけ・お礼を渡すか渡さないか",
+      "domain": "social_etiquette",
+      "stage_hint": "引っ越し業者、葬儀、宿、学校行事",
+      "tension_hint": "親世代と自分の世代でずれる『常識』"
+    },
+    {
+      "id": "pineapple_pizza",
+      "title": "パイナップルはピザに乗せていいか",
+      "domain": "food_preference",
+      "stage_hint": "家族のピザの夜、職場の歓迎会、子どもの誕生日",
+      "tension_hint": "好みより『理屈っぽくなれるか／なれないか』が見える"
+    },
+    {
+      "id": "escalator_side",
+      "title": "エスカレーターは右に立つか左に立つか",
+      "domain": "language_dialect",
+      "stage_hint": "出張先、初出社の朝、観光地",
+      "tension_hint": "並んだ瞬間に、その街に馴染んでいるかが分かる"
+    },
+    {
+      "id": "kotatsu_pet",
+      "title": "こたつの中の主導権（人間 vs 猫）",
+      "domain": "daily_life",
+      "stage_hint": "実家、独居老人の家、休日の家庭",
+      "tension_hint": "誰のための場所だったか、ふと逆転する瞬間"
+    },
+    {
+      "id": "convenience_choice",
+      "title": "コンビニはセブン・ファミマ・ローソンのどれ派か",
+      "domain": "daily_life",
+      "stage_hint": "通勤路、出張先、引っ越し先",
+      "tension_hint": "変わった環境で、ついいつもの店を探してしまう"
+    },
+    {
+      "id": "okazu_main",
+      "title": "卵かけご飯はおかずになるか",
+      "domain": "food_preference",
+      "stage_hint": "夜食、学生寮、家族の朝",
+      "tension_hint": "貧しさ・贅沢・思い出が、ひとつの卵に集まる"
+    },
+    {
+      "id": "wash_or_skip",
+      "title": "毎日お風呂に入るか入らないか",
+      "domain": "daily_life",
+      "stage_hint": "家族の生活、寮、介護の現場",
+      "tension_hint": "体力・季節・年齢で『当たり前』が変わっていく"
+    },
+    {
+      "id": "smartphone_at_dinner",
+      "title": "食事中スマホを見るか見ないか",
+      "domain": "social_etiquette",
+      "stage_hint": "家族の食卓、定食屋、デート",
+      "tension_hint": "見る／見ないの線引きが、世代と立場で揺れる"
+    },
+    {
+      "id": "ringtone_or_silent",
+      "title": "電話に出るか出ないか（着信音 or マナー）",
+      "domain": "communication",
+      "stage_hint": "教室、職員室、病院の待合室",
+      "tension_hint": "親からの電話、上司からの電話、出ない選択の重さ"
+    },
+    {
+      "id": "presents_open_when",
+      "title": "プレゼントはその場で開けるか持ち帰るか",
+      "domain": "social_etiquette",
+      "stage_hint": "誕生日会、結婚式、子どもの友達",
+      "tension_hint": "気を遣う側と気を遣わせる側、両方の沈黙"
+    },
+    {
+      "id": "phone_voice_or_text",
+      "title": "電話派かLINE派か",
+      "domain": "communication",
+      "stage_hint": "親と子、職場、長く会っていない友達",
+      "tension_hint": "声を聞きたい人と、文字でいたい人のすれ違い"
+    },
+    {
+      "id": "food_court_seat",
+      "title": "フードコートで席をどう確保するか",
+      "domain": "social_etiquette",
+      "stage_hint": "ショッピングモール、家族の昼食、子連れ",
+      "tension_hint": "荷物・ハンカチ・年寄りの席取りに見える人柄"
+    }
+  ]
+}

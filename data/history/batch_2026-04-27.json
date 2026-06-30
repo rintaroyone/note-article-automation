@@ -1,0 +1,116 @@
+[
+  {
+    "date": "2026-04-27",
+    "theme": "毎年この時期だけ咲く庭の花の名前を、今年初めて母に聞いた——あの花はもうずっと前から咲いていたのに、見ていたはずなのに、知らないままでいた",
+    "title": "アジュガの午後",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-27.md",
+    "char_count": 1065,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "アジュガの午後",
+      "日陰の名前",
+      "見ていたけれど"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-28",
+    "theme": "朝の通勤電車が急停車して、見知らぬ人の肩に頭が触れた——その人は何も言わず、私も何も言わず、電車はまた静かに動き出した",
+    "title": "吊り革",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-28.md",
+    "char_count": 940,
+    "warnings": [
+      "文字数不足: 940字（最低1000字）"
+    ],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "吊り革",
+      "触れた、かもしれない",
+      "晴れ予報の朝"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-29",
+    "theme": "春雨の夜、幼なじみから久しぶりにかかってきた電話が、五秒で切れた——かけ直そうとしたまま、画面を見つめてもう三十分が過ぎていた",
+    "title": "五秒のつづき",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-29.md",
+    "char_count": 1121,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "五秒のつづき",
+      "かけ直さない夜",
+      "雨と、もしもし"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-04-30",
+    "theme": "息子が高校に入学した翌朝、夫と二人きりで食べた朝ごはんが、妙に静かだった——卵が一個余っていることに、昼過ぎになって気がついた",
+    "title": "戻した一個",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-04-30.md",
+    "char_count": 1087,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "戻した一個",
+      "空いた席",
+      "三個ぶんの朝"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-05-01",
+    "theme": "退職した祖父がバス停の時刻表をいつまでも眺めていた——乗る予定のないバスを、ただ春の光の中で待っているように見えた",
+    "title": "バス停の時刻表",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-05-01.md",
+    "char_count": 1054,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "バス停の時刻表",
+      "用のない乗車",
+      "次のバスまで四十分"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-05-02",
+    "theme": "三月まで通っていた塾の前をたまたま通りかかった——窓の中に知らない子どもの後ろ姿があって、黒板には私が習ったのと同じ公式が書いてあった",
+    "title": "解の公式",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-05-02.md",
+    "char_count": 1144,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "解の公式",
+      "空気の抜けたまま",
+      "ガラスの向こう側"
+    ],
+    "note_status": "saved"
+  },
+  {
+    "date": "2026-05-03",
+    "theme": "春の帰り道、傘を忘れた雨の日に軒先で雨宿りしていたら、中学の担任だった人とすれ違った——向こうは気づかなかったか、気づかないふりをしていた",
+    "title": "惜しいね",
+    "output_path": "/Users/milintailang/Desktop/Note Article/output/2026-05-03.md",
+    "char_count": 1142,
+    "warnings": [],
+    "status": "generated",
+    "error": null,
+    "title_candidates": [
+      "惜しいね",
+      "庇の下、半秒",
+      "傘を持っていた"
+    ],
+    "note_status": "saved"
+  }
+]

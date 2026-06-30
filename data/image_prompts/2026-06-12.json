@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A weathered upright piano seen from the side in a modest community hall, late afternoon light filtering through frosted glass windows casting soft pale rectangles on a wooden floor. On the piano bench, a small pair of black dress shoes and the edge of a folded program booklet. The piano keys are visible but no hands are present. A single folding metal chair stands slightly apart in the mid-ground, empty. The scene is still, as if sound has just faded. Muted warm tones — aged ivory, dusty grey, faint amber — with gentle shadows. Slightly desaturated, painterly texture somewhere between photography and watercolor illustration. Quiet and unhurried composition. Wide horizontal frame with generous negative space on the left side for text placement. No people visible. No dramatic lighting. The mood is tender and a little unresolved, like a breath held just a moment too long.",
+  "style_notes_ja": "「楽譜通りではない何か」を弾き終えた直後の余韻を、人物ではなくピアノと小道具で静かに表現する。叱ることも褒めることもできずにいる父親の戸惑いと、その奥に芽生えたわずかな驚きを、空気の静けさとして画面に宿らせる。",
+  "motifs": [
+    "古びたアップライトピアノ",
+    "折りたたまれたプログラム冊子",
+    "黒い革靴（子どもサイズ）",
+    "すりガラス越しの夕方の光",
+    "空の折りたたみ椅子"
+  ],
+  "palette": [
+    "aged ivory",
+    "dusty grey",
+    "pale amber",
+    "soft charcoal",
+    "muted warm white"
+  ],
+  "time_of_day": "late afternoon",
+  "composition": "wide horizontal with generous left negative space",
+  "generated_at": "2026-05-26T22:22:46",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-12.md"
+}

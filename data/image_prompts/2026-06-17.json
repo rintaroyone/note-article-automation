@@ -1,0 +1,22 @@
+{
+  "prompt_en": "A quiet late-night kitchen or dining table scene in early May. A laptop screen glows softly in the dim room, showing a paused video player interface with a small view counter visible. A half-drunk can of beer sits beside the laptop. A loose flyer rests on the edge of the table, slightly curled. A glass of milky-white drink — Calpis water — sits nearby, condensation on the outside. Warm, low lamplight from one side. A sheer curtain near a window moves faintly, hinting at a night breeze. No faces visible. Wide horizontal composition with generous negative space on the left side for text. The mood is quiet, a little tender, suspended between small hope and ordinary evening. Muted warm tones: amber from the lamp, cool blue-grey from the screen, soft beige from the table surface. Photorealistic but with a painterly softness. Low contrast, low saturation. The glow of the screen is the emotional center.",
+  "style_notes_ja": "再生数という小さな数字に宿る、名もない誰かへの淡い期待を、ノートパソコンの画面の光とビール缶・コップという夜の卓上の小道具で静かに表現する。人物の存在は気配だけに留め、余白に余韻を持たせる。",
+  "motifs": [
+    "ノートパソコンの画面の光",
+    "ビール缶",
+    "カルピスウォーターのグラス",
+    "チラシ",
+    "夜風にゆれるカーテン"
+  ],
+  "palette": [
+    "warm amber",
+    "cool blue-grey",
+    "soft beige",
+    "muted ivory",
+    "dim shadow brown"
+  ],
+  "time_of_day": "late night",
+  "composition": "wide horizontal with left negative space, screen glow as focal point",
+  "generated_at": "2026-05-26T22:23:42",
+  "source_md": "/Users/milintailang/Desktop/Note Article/output/2026-06-17.md"
+}
